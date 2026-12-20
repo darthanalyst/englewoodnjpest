@@ -448,3 +448,12 @@ ul,ol{margin:0 0 1.05em;padding-left:1.2em}
 }
 @media (max-width:640px){ .ft-top{grid-template-columns:1fr;gap:30px} }
 @media (max-width:420px){ .wrap{padding:0 18px} }
+
+/* a11y contrast overrides: generated from an axe-core scan of the live site */
+#main > section.region:nth-of-type(6) > div.wrap > div.region-panel > div.region-body:nth-of-type(2) > p.region-note:nth-of-type(2):not(#a11y-x) { color: #677685; }
+body > footer.ft > div.wrap:nth-of-type(2) > div.ft-brand:nth-of-type(1) > a.ft-logo:nth-of-type(1) > span:nth-of-type(2) > i:not(#a11y-x) { color: #e54c60; }
+body > footer.ft > div.wrap:nth-of-type(3) > p:nth-of-type(1):not(#a11y-x) { color: #7a8392; }
+body > footer.ft > div.wrap:nth-of-type(3) > p.ft-disc:nth-of-type(2):not(#a11y-x) { color: #788394; }
+#main > section.badges:nth-of-type(2) > div.wrap > div.badge-row > div.badge-card > span:nth-of-type(2):not(#a11y-x) { color: #677685; }
+#main > section.faq > div.wrap > p.faq-call:not(#a11y-x) { color: #677685; }
+/* end a11y contrast overrides */
