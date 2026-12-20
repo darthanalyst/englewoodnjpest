@@ -5,7 +5,7 @@
   --navy:#122747; --navy-d:#0C1B33; --navy-l:#1E3E6B; --navy-xl:#EAEFF6;
   --ink:#17181C; --ink-l:#25272E;
   --star:#F4C542;
-  --head:#152238; --body:#44515F; --muted:#7C8A99;
+  --head:#152238; --body:#44515F; --muted:#677685;
   --bg:#fff; --panel:#EDF1F5; --panel2:#F6F8FA; --line:#DEE4EC;
   --wrap:1200px; --r:12px; --r-lg:18px;
   --sh-sm:0 2px 8px rgba(18,39,71,.06), 0 8px 22px rgba(18,39,71,.05);
@@ -387,8 +387,8 @@ ul,ol{margin:0 0 1.05em;padding-left:1.2em}
 .ft-col a:hover{color:#fff}
 .ft-hours li{font-size:.88rem;color:#9aa3b2}
 .ft-bot{border-top:1px solid rgba(255,255,255,.08);padding:22px 0 92px}
-.ft-bot p{font-size:.82rem;color:#727c8b;margin:0 0 .5rem}
-.ft-disc{font-size:.77rem !important;color:#606a79 !important;max-width:100ch}
+.ft-bot p{font-size:.82rem;color:#7a8392;margin:0 0 .5rem}
+.ft-disc{font-size:.77rem !important;color:#788394 !important;max-width:100ch}
 
 /* sticky call bar */
 .callbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:150;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;font-family:Barlow,sans-serif;font-weight:700;font-size:1.05rem;padding:14px;box-shadow:0 -4px 20px rgba(0,0,0,.2)}
